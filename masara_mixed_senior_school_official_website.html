@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masara Mixed Senior School | Suna West, Migori County</title>
+  <meta name="description" content="Official institutional website of Masara Mixed Senior School, a public mixed-gender boarding senior school located in Suna West Sub-County, Migori County, Kenya." />
+  
+  <!-- Google Fonts: Playfair Display (Editorial Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="Masara logo.jpeg">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: {
+              DEFAULT: '#5B1324',
+              dark: '#420B18',
+              light: '#761B31',
+              muted: '#F4EAEC'
+            },
+            ivory: {
+              DEFAULT: '#FAF7F2',
+              warm: '#F2ECE1',
+              deep: '#E6DEC8'
+            },
+            navy: {
+              DEFAULT: '#101D35',
+              charcoal: '#1E242B',
+              slate: '#4A5568'
+            },
+            gold: {
+              DEFAULT: '#B88A44',
+              light: '#D4B075',
+              dark: '#946C2E'
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Editorial Polish & Scroll Reveal Transitions */
+    body {
+      background-color: #FAF7F2;
+      color: #1E242B;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Subtle editorial link underline animation */
+    .editorial-link {
+      position: relative;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+    .editorial-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transform: scaleX(0.35);
+      transform-origin: left center;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Navigation transition states */
+    .nav-transparent {
+      background-color: transparent;
+      border-bottom: 1px solid rgba(250, 247, 242, 0.16);
+      color: #FAF7F2;
+    }
+    .nav-scrolled {
+      background-color: rgba(250, 247, 242, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(16, 29, 53, 0.12);
+      color: #101D35;
+    }
+
+    /* Subtle scroll reveal with reduced-motion support */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s ease-out, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    /* Academic Accordion Ledger */
+    .ledger-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+    .ledger-panel > div {
+      overflow: hidden;
+    }
+    .ledger-item.active .ledger-panel {
+      grid-template-rows: 1fr;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-ivory">
+
+  <!-- TOP INSTITUTIONAL REGISTRY UTILITY BAR -->
+  <div id="utility-bar" class="bg-burgundy-dark text-ivory/90 text-xs tracking-wide border-b border-gold/25 relative z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-2 flex flex-col sm:flex-row justify-between items-center gap-1.5">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-[11px] uppercase tracking-widest text-ivory/80">
+        <span>Public Mixed Boarding School</span>
+        <span class="text-gold">•</span>
+        <span>KNEC: <strong class="text-ivory font-medium">44744110</strong></span>
+        <span class="text-gold">•</span>
+        <span>UIC: <strong class="text-ivory font-medium">Y4K6</strong></span>
+        <span class="hidden md:inline text-gold">•</span>
+        <span class="hidden md:inline">Cluster: <strong class="text-ivory font-medium">C3</strong></span>
+      </div>
+      <div class="flex items-center gap-5 text-[11px] tracking-wider">
+        <a href="tel:+254720902104" class="hover:text-gold-light transition-colors">+254 720 902 104</a>
+        <span class="text-ivory/30">|</span>
+        <a href="mailto:alokadan2015@gmail.com" class="hover:text-gold-light transition-colors">alokadan2015@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY NAVIGATION BAR -->
+  <header id="main-header" class="sticky top-0 z-40 transition-all duration-300 nav-scrolled">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- School Crest & Title -->
+        <a href="#home" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 bg-white p-1 border border-navy/15 flex items-center justify-center shrink-0">
+            <img 
+              src="Masara logo.jpeg" 
+              alt="Masara Mixed Senior School Official Crest — Strive For Excellence" 
+              class="w-full h-full object-contain"
+              onerror="this.onerror=null; this.src='https://placehold.co/120x120/FAF7F2/101D35?text=MMSS';"
+            />
+          </div>
+          <div>
+            <span class="block font-editorial font-bold text-base sm:text-lg tracking-tight leading-tight text-navy group-hover:text-burgundy transition-colors">
+              MASARA MIXED
+            </span>
+            <span class="block text-[11px] sm:text-xs uppercase tracking-[0.2em] text-burgundy font-medium mt-0.5">
+              Senior School
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8 text-[13px] font-medium tracking-wide">
+          <a href="#home" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">Home</a>
+          <a href="#about" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">About Us</a>
+          <a href="#academics" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">Academics</a>
+          <a href="#student-life" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">Student Life</a>
+          <a href="#leadership-admissions" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">Admissions</a>
+          <a href="#news" class="text-navy hover:text-burgundy transition-colors py-1 border-b border-transparent hover:border-burgundy">News &amp; Events</a>
+          <a href="#contact" class="px-4 py-2.5 bg-burgundy text-ivory text-xs uppercase tracking-widest font-medium hover:bg-burgundy-dark transition-colors">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button 
+          id="mobile-menu-btn" 
+          type="button" 
+          aria-expanded="false" 
+          aria-controls="mobile-drawer"
+          aria-label="Open Navigation Menu"
+          class="lg:hidden p-2.5 border border-navy/20 text-navy hover:border-burgundy hover:text-burgundy transition-colors"
+        >
+          <svg id="icon-menu" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M6 6l12 12M6 18L18 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-ivory border-t border-navy/10 px-6 py-6">
+      <nav aria-label="Mobile Navigation" class="flex flex-col space-y-4 text-sm font-medium text-navy">
+        <a href="#home" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">Home</a>
+        <a href="#about" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">About Us</a>
+        <a href="#academics" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">Academics</a>
+        <a href="#student-life" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">Student Life</a>
+        <a href="#leadership-admissions" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">Admissions &amp; Leadership</a>
+        <a href="#news" class="mobile-nav-link py-1.5 border-b border-navy/10 hover:text-burgundy">News &amp; Events</a>
+        <a href="#contact" class="mobile-nav-link pt-2 text-burgundy font-semibold uppercase tracking-widest text-xs">Contact &amp; Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION — FULL-BLEED EDITORIAL PHOTOGRAPHIC COMPOSITION -->
+    <section id="home" class="relative min-h-[82vh] lg:min-h-[88vh] flex items-center bg-navy overflow-hidden">
+      <!-- Background Campus / Learning Composition -->
+      <div class="absolute inset-0">
+        <img 
+          src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85" 
+          alt="Academic campus walkway and learning environment" 
+          class="w-full h-full object-cover object-center opacity-45"
+          onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/101D35/FAF7F2?text=Masara+Mixed+Senior+School';"
+        />
+        <!-- Deep institutional vignette overlay (no artificial neon gradients) -->
+        <div class="absolute inset-0 bg-navy/70"></div>
+        <div class="absolute inset-y-0 left-0 w-full lg:w-3/4 bg-gradient-to-r from-navy/95 via-navy/75 to-transparent"></div>
+      </div>
+
+      <!-- Hero Editorial Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-20 lg:py-28 w-full">
+        <div class="max-w-3xl">
+          <div class="flex items-center gap-3 mb-6">
+            <span class="w-10 h-[1px] bg-gold"></span>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold-light font-medium">
+              Suna West Sub-County • Migori County, Kenya
+            </span>
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-semibold text-ivory leading-[1.12] tracking-tight mb-6">
+            Education That Shapes Character. Knowledge That Builds Futures.
+          </h1>
+
+          <p class="text-base sm:text-lg text-ivory/85 font-light leading-relaxed max-w-2xl mb-10">
+            Welcome to Masara Mixed Senior School — a community committed to learning, personal development, discipline, and preparing learners for tomorrow.
+          </p>
+
+          <!-- Typography-Led & Fine-Border Calls to Action (No arrows, no pills) -->
+          <div class="flex flex-wrap items-center gap-6 sm:gap-8">
+            <a 
+              href="#about" 
+              class="px-7 py-4 bg-burgundy text-ivory text-xs sm:text-sm uppercase tracking-[0.18em] font-medium border border-burgundy hover:bg-burgundy-dark hover:border-gold transition-colors duration-300"
+            >
+              Discover Our School
+            </a>
+            <a 
+              href="#academics" 
+              class="px-7 py-4 bg-transparent text-ivory text-xs sm:text-sm uppercase tracking-[0.18em] font-medium border border-ivory/45 hover:border-gold hover:text-gold-light transition-colors duration-300"
+            >
+              Explore Academics
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Hero Institutional Fact Strip -->
+        <div class="mt-16 pt-8 border-t border-ivory/15 grid grid-cols-2 md:grid-cols-4 gap-6 text-ivory/90">
+          <div>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-gold-light mb-1">Institution Category</span>
+            <span class="font-editorial text-lg">Public Senior School</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-gold-light mb-1">Enrolment &amp; Boarding</span>
+            <span class="font-editorial text-lg">Mixed-Gender Boarding</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-gold-light mb-1">Official KNEC Code</span>
+            <span class="font-editorial text-lg">44744110</span>
+          </div>
+          <div>
+            <span class="block text-[10px] uppercase tracking-[0.22em] text-gold-light mb-1">Guiding Ethos</span>
+            <span class="font-editorial text-lg italic">Strive for Excellence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SCHOOL INTRODUCTION — ASYMMETRICAL EDITORIAL SPLIT LAYOUT -->
+    <section id="about" class="py-20 lg:py-28 bg-ivory border-b border-navy/10 reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          
+          <!-- Left Editorial Narrative (7 Columns) -->
+          <div class="lg:col-span-7">
+            <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-4">
+              Institutional Identity
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-navy leading-[1.18] mb-8">
+              More Than a School. A Foundation for Tomorrow.
+            </h2>
+
+            <!-- Institutional Classification Metadata Strip -->
+            <div class="flex flex-wrap items-center gap-y-2 gap-x-4 py-4 px-5 bg-ivory-warm border-l-2 border-burgundy text-xs uppercase tracking-[0.14em] text-navy font-medium mb-8">
+              <span>Public Institution</span>
+              <span class="text-gold">•</span>
+              <span>Mixed-Gender (Boys &amp; Girls)</span>
+              <span class="text-gold">•</span>
+              <span>Boarding School</span>
+              <span class="text-gold">•</span>
+              <span>Suna West, Migori County</span>
+            </div>
+
+            <div class="space-y-5 text-navy-charcoal/90 text-base leading-[1.8] font-normal">
+              <p>
+                Formerly known as <strong>Masara Mixed Secondary School</strong>, Masara Mixed Senior School stands as a dedicated public boarding institution in Suna West Sub-County, within Migori County in the Nyanza region of Kenya.
+              </p>
+              <p>
+                Bringing together boys and girls within a structured, disciplined boarding environment, the school is anchored in the conviction that academic rigor and character formation belong together. Every learner is guided to cultivate intellectual curiosity, personal accountability, and mutual respect.
+              </p>
+              <p>
+                Guided by the school motto inscribed on our crest — <em>“Strive for Excellence”</em> — our community works closely with parents, guardians, and educational stakeholders to nurture well-rounded citizens prepared for higher education and purposeful service to society.
+              </p>
+            </div>
+
+            <div class="mt-9 pt-6 border-t border-navy/10 flex flex-wrap items-center justify-between gap-4">
+              <a href="#leadership-admissions" class="editorial-link text-xs uppercase tracking-[0.2em] font-semibold text-burgundy">
+                Office of the Principal &amp; Admissions
+              </a>
+              <span class="text-xs text-navy-slate">Region: Nyanza, Republic of Kenya</span>
+            </div>
+          </div>
+
+          <!-- Right Institutional Registry & Crest Dossier (5 Columns) -->
+          <div class="lg:col-span-5 bg-ivory-warm border border-navy/15 p-8 sm:p-10">
+            <div class="flex items-center gap-5 pb-7 mb-7 border-b border-navy/15">
+              <div class="w-20 h-20 bg-white p-2 border border-navy/10 shrink-0">
+                <img 
+                  src="Masara logo.jpeg" 
+                  alt="Masara Secondary School Crest" 
+                  class="w-full h-full object-contain"
+                  onerror="this.onerror=null; this.src='https://placehold.co/160x160/FAF7F2/101D35?text=Crest';"
+                />
+              </div>
+              <div>
+                <span class="block text-[11px] uppercase tracking-[0.2em] text-burgundy font-semibold">Official School Registry</span>
+                <h3 class="font-editorial text-xl font-semibold text-navy mt-1">Masara Mixed Senior School</h3>
+                <p class="text-xs text-navy-slate mt-1">Formerly Masara Mixed Secondary School</p>
+              </div>
+            </div>
+
+            <dl class="divide-y divide-navy/10 text-sm">
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">Institution Type</dt>
+                <dd class="font-medium text-navy text-right">Public Mixed Boarding</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">Administrative Location</dt>
+                <dd class="font-medium text-navy text-right">Suna West, Migori County</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">School Cluster</dt>
+                <dd class="font-medium text-navy text-right">Cluster C3</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">KNEC Examination Code</dt>
+                <dd class="font-semibold text-burgundy text-right tracking-wider">44744110</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">UIC Identifier</dt>
+                <dd class="font-medium text-navy text-right tracking-wider">Y4K6</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">Institutional Serial No.</dt>
+                <dd class="font-medium text-navy text-right">6065</dd>
+              </div>
+              <div class="py-3.5 flex justify-between gap-4">
+                <dt class="text-navy-slate">School Principal</dt>
+                <dd class="font-medium text-navy text-right">Aloka Omondi Daniel</dd>
+              </div>
+            </dl>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SCIENCE & PRACTICAL LEARNING FEATURE (PROMINENT UPLOADED IMAGE) -->
+    <section id="practical-learning" class="py-20 lg:py-28 bg-ivory-warm border-b border-navy/10 reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        
+        <!-- Asymmetrical 60/40 Editorial Showcase -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          
+          <!-- Prominent Photograph (7 Columns ~ 58-60% width) -->
+          <div class="lg:col-span-7">
+            <figure class="bg-white p-3 sm:p-4 border border-navy/15">
+              <div class="overflow-hidden bg-navy/5">
+                <img 
+                  src="High-School-Practicals.jpg" 
+                  alt="Students conducting chemistry titration and physics laboratory practical experiments" 
+                  class="w-full h-auto object-contain block mx-auto"
+                  onerror="this.onerror=null; this.src='https://placehold.co/960x720/5B1324/FAF7F2?text=Science+Laboratory+Practicals';"
+                />
+              </div>
+              <figcaption class="pt-3.5 px-1 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-navy-slate border-t border-navy/10 mt-3">
+                <span class="font-medium text-navy">Laboratory Practical Sessions — Empirical Observation &amp; Inquiry</span>
+                <span class="uppercase tracking-[0.16em] text-[10px] text-burgundy">Sciences Department</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Editorial Narrative Alongside Photograph (5 Columns) -->
+          <div class="lg:col-span-5">
+            <p class="text-[11px] uppercase tracking-[0.24em] text-burgundy font-semibold mb-4">
+              Discovery &bull; Experimentation &bull; Innovation
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy leading-[1.18] mb-6">
+              Learning Beyond the Classroom.
+            </h2>
+            <div class="w-12 h-[1px] bg-gold mb-6"></div>
+            <p class="text-navy-charcoal/90 text-base leading-[1.8] mb-6">
+              Practical learning creates opportunities for learners to explore ideas, develop critical thinking, and connect classroom knowledge with real-world experiences.
+            </p>
+            <p class="text-navy-charcoal/80 text-sm leading-[1.8] mb-8">
+              Through structured laboratory practicals in volumetric analysis, physical measurements, and biological observation, learners build precision, methodical discipline, and confidence in scientific investigation.
+            </p>
+
+            <!-- Restrained Typographic Pillars -->
+            <div class="border-t border-navy/15 pt-6 space-y-4">
+              <div class="flex items-start gap-4">
+                <span class="font-editorial text-gold font-semibold text-lg leading-none mt-0.5">01</span>
+                <div>
+                  <h3 class="text-sm font-semibold text-navy uppercase tracking-wider">Empirical Investigation</h3>
+                  <p class="text-xs text-navy-slate mt-1 leading-relaxed">Hands-on titration, apparatus calibration, and structured laboratory reporting.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <span class="font-editorial text-gold font-semibold text-lg leading-none mt-0.5">02</span>
+                <div>
+                  <h3 class="text-sm font-semibold text-navy uppercase tracking-wider">Collaborative Scientific Method</h3>
+                  <p class="text-xs text-navy-slate mt-1 leading-relaxed">Guided teamwork that reinforces laboratory safety, accuracy, and analytical deduction.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ACADEMIC EXCELLENCE — EDITORIAL LEDGER LAYOUT (NOT IDENTICAL SQUARE CARDS) -->
+    <section id="academics" class="py-20 lg:py-28 bg-ivory border-b border-navy/10 reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          
+          <!-- Left Sticky Editorial Introduction (5 Columns) -->
+          <div class="lg:col-span-5">
+            <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-4">
+              Academic Curriculum
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy leading-[1.18] mb-6">
+              Building Knowledge. Inspiring Possibilities.
+            </h2>
+            <p class="text-navy-charcoal/90 text-base leading-[1.8] mb-6">
+              Our academic programme emphasizes conceptual clarity, disciplined study habits, and balanced intellectual growth across the sciences, humanities, languages, and applied disciplines.
+            </p>
+            <p class="text-sm text-navy-slate leading-[1.8] mb-8">
+              Select any academic department in the directory to review its core learning focus and pedagogical priorities at Masara Mixed Senior School.
+            </p>
+            <a href="#contact" class="editorial-link text-xs uppercase tracking-[0.2em] font-semibold text-burgundy">
+              Inquire About Academic Programmes
+            </a>
+          </div>
+
+          <!-- Right Interactive Editorial Academic Directory (7 Columns) -->
+          <div class="lg:col-span-7 border-t border-navy/20">
+            
+            <!-- Item 1: Sciences -->
+            <div class="ledger-item active border-b border-navy/20">
+              <button type="button" class="ledger-toggle w-full py-6 flex items-baseline justify-between text-left gap-6 group focus:outline-none">
+                <div class="flex items-baseline gap-5">
+                  <span class="font-editorial text-sm text-gold font-semibold">I.</span>
+                  <span class="font-editorial text-2xl text-navy group-hover:text-burgundy transition-colors">Sciences</span>
+                </div>
+                <span class="ledger-indicator text-xs uppercase tracking-[0.2em] text-burgundy font-medium">Expanded</span>
+              </button>
+              <div class="ledger-panel">
+                <div class="pb-7 pl-9 pr-4">
+                  <p class="text-sm text-navy-charcoal/90 leading-relaxed mb-3">
+                    Encompassing Biology, Chemistry, and Physics, the Sciences department cultivates inquiry-based understanding of the natural and physical world through regular laboratory sessions and theoretical rigor.
+                  </p>
+                  <p class="text-xs uppercase tracking-wider text-navy-slate">
+                    Focus Areas: Experimental Analysis &bull; Scientific Reasoning &bull; Laboratory Safety
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2: Mathematics -->
+            <div class="ledger-item border-b border-navy/20">
+              <button type="button" class="ledger-toggle w-full py-6 flex items-baseline justify-between text-left gap-6 group focus:outline-none">
+                <div class="flex items-baseline gap-5">
+                  <span class="font-editorial text-sm text-gold font-semibold">II.</span>
+                  <span class="font-editorial text-2xl text-navy group-hover:text-burgundy transition-colors">Mathematics</span>
+                </div>
+                <span class="ledger-indicator text-xs uppercase tracking-[0.2em] text-navy-slate group-hover:text-burgundy font-medium">Details</span>
+              </button>
+              <div class="ledger-panel">
+                <div class="pb-7 pl-9 pr-4">
+                  <p class="text-sm text-navy-charcoal/90 leading-relaxed mb-3">
+                    Strengthening logical deduction, quantitative fluency, and structured problem-solving essential across all senior school pathways and everyday decision-making.
+                  </p>
+                  <p class="text-xs uppercase tracking-wider text-navy-slate">
+                    Focus Areas: Analytical Problem-Solving &bull; Quantitative Literacy &bull; Daily Practice
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3: Languages -->
+            <div class="ledger-item border-b border-navy/20">
+              <button type="button" class="ledger-toggle w-full py-6 flex items-baseline justify-between text-left gap-6 group focus:outline-none">
+                <div class="flex items-baseline gap-5">
+                  <span class="font-editorial text-sm text-gold font-semibold">III.</span>
+                  <span class="font-editorial text-2xl text-navy group-hover:text-burgundy transition-colors">Languages &amp; Literature</span>
+                </div>
+                <span class="ledger-indicator text-xs uppercase tracking-[0.2em] text-navy-slate group-hover:text-burgundy font-medium">Details</span>
+              </button>
+              <div class="ledger-panel">
+                <div class="pb-7 pl-9 pr-4">
+                  <p class="text-sm text-navy-charcoal/90 leading-relaxed mb-3">
+                    Developing articulate expression, critical reading, and cultural appreciation through English, Kiswahili, and literary study.
+                  </p>
+                  <p class="text-xs uppercase tracking-wider text-navy-slate">
+                    Focus Areas: Composition &amp; Rhetoric &bull; Literary Appreciation &bull; Public Speaking
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4: Humanities -->
+            <div class="ledger-item border-b border-navy/20">
+              <button type="button" class="ledger-toggle w-full py-6 flex items-baseline justify-between text-left gap-6 group focus:outline-none">
+                <div class="flex items-baseline gap-5">
+                  <span class="font-editorial text-sm text-gold font-semibold">IV.</span>
+                  <span class="font-editorial text-2xl text-navy group-hover:text-burgundy transition-colors">Humanities</span>
+                </div>
+                <span class="ledger-indicator text-xs uppercase tracking-[0.2em] text-navy-slate group-hover:text-burgundy font-medium">Details</span>
+              </button>
+              <div class="ledger-panel">
+                <div class="pb-7 pl-9 pr-4">
+                  <p class="text-sm text-navy-charcoal/90 leading-relaxed mb-3">
+                    Grounding learners in civic responsibility, ethical discernment, historical perspective, and environmental awareness through History, Geography, and Religious Education.
+                  </p>
+                  <p class="text-xs uppercase tracking-wider text-navy-slate">
+                    Focus Areas: Civic Stewardship &bull; Environmental Literacy &bull; Ethical Leadership
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5: Technical & Practical Learning -->
+            <div class="ledger-item border-b border-navy/20">
+              <button type="button" class="ledger-toggle w-full py-6 flex items-baseline justify-between text-left gap-6 group focus:outline-none">
+                <div class="flex items-baseline gap-5">
+                  <span class="font-editorial text-sm text-gold font-semibold">V.</span>
+                  <span class="font-editorial text-2xl text-navy group-hover:text-burgundy transition-colors">Technical &amp; Practical Learning</span>
+                </div>
+                <span class="ledger-indicator text-xs uppercase tracking-[0.2em] text-navy-slate group-hover:text-burgundy font-medium">Details</span>
+              </button>
+              <div class="ledger-panel">
+                <div class="pb-7 pl-9 pr-4">
+                  <p class="text-sm text-navy-charcoal/90 leading-relaxed mb-3">
+                    Equipping learners with applied competencies, resourcefulness, and practical life skills that bridge classroom theory with productive enterprise.
+                  </p>
+                  <p class="text-xs uppercase tracking-wider text-navy-slate">
+                    Focus Areas: Applied Competencies &bull; Resource Management &bull; Practical Readiness
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. STUDENT LIFE & BOARDING EXPERIENCE — EDITORIAL STORYTELLING -->
+    <section id="student-life" class="py-20 lg:py-28 bg-navy text-ivory reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        
+        <div class="max-w-3xl mb-16">
+          <p class="text-xs uppercase tracking-[0.24em] text-gold-light font-semibold mb-4">
+            Student Life &amp; Boarding Ethos
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[42px] font-semibold text-ivory leading-[1.18] mb-5">
+            A Disciplined Community Where Young People Grow Together.
+          </h2>
+          <p class="text-ivory/80 text-base leading-[1.8] font-light">
+            As a mixed-gender boarding school in Suna West, Masara Mixed Senior School fosters a supportive daily rhythm where boys and girls learn mutual respect, self-reliance, and shared responsibility.
+          </p>
+        </div>
+
+        <!-- Staggered Editorial Columns (Asymmetrical Layout, no identical boxed cards) -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-12 border-t border-ivory/15 pt-12">
+          
+          <div class="md:col-span-4 md:pr-4">
+            <span class="text-xs font-mono text-gold-light tracking-widest block mb-3">01 / COMMUNITY</span>
+            <h3 class="font-editorial text-2xl text-ivory mb-3">Learning &amp; Collaboration</h3>
+            <p class="text-sm text-ivory/75 leading-[1.8]">
+              Structured evening prep, peer study groups, and attentive teacher mentorship encourage learners to take ownership of their academic progress while supporting one another.
+            </p>
+          </div>
+
+          <div class="md:col-span-4 md:border-l md:border-ivory/15 md:pl-8">
+            <span class="text-xs font-mono text-gold-light tracking-widest block mb-3">02 / CHARACTER</span>
+            <h3 class="font-editorial text-2xl text-ivory mb-3">Discipline &amp; Personal Development</h3>
+            <p class="text-sm text-ivory/75 leading-[1.8]">
+              Boarding life instills time management, personal integrity, cleanliness, and resilience — foundational habits that serve learners well beyond their senior school years.
+            </p>
+          </div>
+
+          <div class="md:col-span-4 md:border-l md:border-ivory/15 md:pl-8">
+            <span class="text-xs font-mono text-gold-light tracking-widest block mb-3">03 / HOLISTIC GROWTH</span>
+            <h3 class="font-editorial text-2xl text-ivory mb-3">Leadership &amp; Co-Curricular Life</h3>
+            <p class="text-sm text-ivory/75 leading-[1.8]">
+              Through student leadership responsibilities, games, and co-curricular participation, learners cultivate teamwork, confidence, and constructive citizenship within the school community.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SCHOOL LEADERSHIP & ADMISSIONS INQUIRY -->
+    <section id="leadership-admissions" class="py-20 lg:py-28 bg-ivory border-b border-navy/10 reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          
+          <!-- Office of the Principal (No fabricated portrait or invented biography) -->
+          <div class="lg:col-span-6 bg-ivory-warm border border-navy/15 p-8 sm:p-12 flex flex-col justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-4">
+                School Leadership
+              </p>
+              <h2 class="font-editorial text-3xl font-semibold text-navy mb-8">
+                Office of the Principal
+              </h2>
+
+              <div class="flex flex-col sm:flex-row sm:items-center gap-6 pb-8 mb-8 border-b border-navy/15">
+                <!-- Dignified Institutional Monogram Seal -->
+                <div class="w-20 h-20 bg-burgundy text-ivory flex flex-col items-center justify-center shrink-0 border border-gold/40">
+                  <span class="font-editorial text-2xl font-semibold tracking-wider">AOD</span>
+                  <span class="text-[9px] uppercase tracking-[0.2em] text-gold-light mt-0.5">Principal</span>
+                </div>
+                <div>
+                  <span class="text-xs uppercase tracking-[0.18em] text-navy-slate block mb-1">Principal</span>
+                  <h3 class="font-editorial text-2xl font-semibold text-navy">
+                    Aloka Omondi Daniel
+                  </h3>
+                  <p class="text-xs text-burgundy font-medium mt-1">
+                    Masara Mixed Senior School &bull; Suna West, Migori County
+                  </p>
+                </div>
+              </div>
+
+              <p class="text-sm text-navy-charcoal/90 leading-[1.8] mb-6">
+                The Office of the Principal oversees academic standards, learner welfare, institutional governance, and engagement with parents, guardians, and the Ministry of Education in Suna West Sub-County.
+              </p>
+            </div>
+
+            <div class="pt-4 flex flex-wrap items-center gap-6 text-xs">
+              <a href="tel:+254720902104" class="editorial-link uppercase tracking-[0.16em] font-semibold text-navy hover:text-burgundy">
+                Direct Line: +254 720 902 104
+              </a>
+              <a href="mailto:alokadan2015@gmail.com" class="editorial-link uppercase tracking-[0.16em] font-semibold text-navy hover:text-burgundy">
+                alokadan2015@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Admissions & Placement Guidance -->
+          <div id="admissions" class="lg:col-span-6 p-8 sm:p-12 border border-navy/15 bg-white flex flex-col justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-4">
+                Admissions &amp; Enrolment
+              </p>
+              <h2 class="font-editorial text-3xl font-semibold text-navy mb-6">
+                Joining Masara Mixed Senior School
+              </h2>
+              <p class="text-sm text-navy-charcoal/90 leading-[1.8] mb-6">
+                Masara Mixed Senior School welcomes placement and transfer inquiries from parents, guardians, and learners seeking a disciplined public mixed-gender boarding environment in Migori County.
+              </p>
+
+              <div class="space-y-4 border-t border-b border-navy/10 py-6 my-6 text-sm">
+                <div class="flex items-start gap-3.5">
+                  <span class="text-burgundy font-editorial font-bold">01.</span>
+                  <p class="text-navy-charcoal/90">
+                    <strong>Placement &amp; Transfers:</strong> Conducted in accordance with Ministry of Education guidelines and vacancy availability across classes.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3.5">
+                  <span class="text-burgundy font-editorial font-bold">02.</span>
+                  <p class="text-navy-charcoal/90">
+                    <strong>Official Reporting Information:</strong> Parents and guardians are advised to contact the Principal’s office directly for verified joining instructions, term dates, and required documentation.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <a 
+                href="#contact" 
+                class="inline-block px-7 py-3.5 bg-burgundy text-ivory text-xs uppercase tracking-[0.18em] font-medium hover:bg-burgundy-dark transition-colors"
+              >
+                Request Admissions Guidance
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. NEWS & ANNOUNCEMENTS (CLEARLY LABELED DEMONSTRATION CONTENT) -->
+    <section id="news" class="py-20 lg:py-28 bg-ivory-warm border-b border-navy/10 reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-3">
+              School Bulletins &amp; Circulars
+            </p>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy">
+              News &amp; Announcements
+            </h2>
+          </div>
+          <div class="px-4 py-2 bg-ivory border border-gold/50 text-xs text-navy-slate">
+            <strong class="text-burgundy font-semibold">Editorial Preview Notice:</strong> Sample demonstration announcements below are editable placeholders for school administration updates.
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial News Layout (1 Lead Notice + 2 Side Notices) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+          
+          <!-- Lead Announcement (7 Columns) -->
+          <article class="lg:col-span-7 bg-ivory border border-navy/15 p-8 sm:p-10 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-3 text-[11px] uppercase tracking-[0.16em] text-burgundy font-medium mb-4">
+                <span>Sample Demonstration Notice</span>
+                <span class="text-gold">&bull;</span>
+                <span class="text-navy-slate">Academic Administration</span>
+              </div>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-navy leading-snug mb-4">
+                Term Opening, Learner Reporting &amp; Academic Orientation
+              </h3>
+              <p class="text-sm text-navy-charcoal/90 leading-[1.8] mb-6">
+                This demonstration notice illustrates how Masara Mixed Senior School publishes official term opening schedules, boarding reporting protocols, and academic orientation circulars for parents, guardians, and students.
+              </p>
+            </div>
+            <div class="pt-5 border-t border-navy/10 flex items-center justify-between text-xs text-navy-slate">
+              <span>Editable Content Slot — Administration Office</span>
+              <a href="#contact" class="editorial-link font-semibold text-burgundy uppercase tracking-wider">Verify With Office</a>
+            </div>
+          </article>
+
+          <!-- Two Stacked Typographic Notices (5 Columns) -->
+          <div class="lg:col-span-5 flex flex-col justify-between divide-y divide-navy/15 border-t border-b border-navy/15">
+            
+            <article class="py-7">
+              <div class="flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-burgundy font-medium mb-2">
+                <span>Sample Demonstration Notice</span>
+                <span class="text-gold">&bull;</span>
+                <span class="text-navy-slate">Sciences</span>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-navy mb-2.5">
+                Laboratory Practical Assessments &amp; Science Preparation
+              </h3>
+              <p class="text-sm text-navy-charcoal/85 leading-relaxed">
+                Editable placeholder for scheduled Chemistry, Biology, and Physics laboratory practical sessions and apparatus readiness notices.
+              </p>
+            </article>
+
+            <article class="py-7">
+              <div class="flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-burgundy font-medium mb-2">
+                <span>Sample Demonstration Notice</span>
+                <span class="text-gold">&bull;</span>
+                <span class="text-navy-slate">Parents &amp; Guardians</span>
+              </div>
+              <h3 class="font-editorial text-xl font-semibold text-navy mb-2.5">
+                Academic Consultation &amp; Visiting Day Guidelines
+              </h3>
+              <p class="text-sm text-navy-charcoal/85 leading-relaxed">
+                Editable placeholder for official parent-teacher academic progress consultations and boarding school visiting schedules.
+              </p>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT & LOCATION SECTION -->
+    <section id="contact" class="py-20 lg:py-28 bg-ivory reveal-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        
+        <div class="max-w-2xl mb-14">
+          <p class="text-xs uppercase tracking-[0.24em] text-burgundy font-semibold mb-3">
+            Contact &amp; Location
+          </p>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-navy mb-4">
+            Connect With Masara Mixed Senior School
+          </h2>
+          <p class="text-sm sm:text-base text-navy-charcoal/85 leading-relaxed">
+            Reach out directly to the school administration in Suna West Sub-County for official inquiries, admissions guidance, or institutional correspondence.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Verified Institutional Contact Details & Regional Map (6 Columns) -->
+          <div class="lg:col-span-6 space-y-8">
+            <div class="bg-ivory-warm border border-navy/15 p-8">
+              <h3 class="font-editorial text-xl font-semibold text-navy pb-4 mb-6 border-b border-navy/15">
+                Official Contact Directory
+              </h3>
+              
+              <dl class="space-y-5 text-sm">
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.18em] text-navy-slate mb-1">Institution</dt>
+                  <dd class="font-semibold text-navy text-base">Masara Mixed Senior School</dd>
+                  <dd class="text-xs text-navy-slate mt-0.5">Formerly Masara Mixed Secondary School</dd>
+                </div>
+
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.18em] text-navy-slate mb-1">Administrative Location</dt>
+                  <dd class="font-medium text-navy">Suna West Sub-County, Migori County, Nyanza Region, Kenya</dd>
+                </div>
+
+                <div>
+                  <dt class="text-[11px] uppercase tracking-[0.18em] text-navy-slate mb-1">Principal</dt>
+                  <dd class="font-medium text-navy">Aloka Omondi Daniel</dd>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-navy/10">
+                  <div>
+                    <dt class="text-[11px] uppercase tracking-[0.18em] text-navy-slate mb-1">Telephone</dt>
+                    <dd>
+                      <a href="tel:+254720902104" class="font-semibold text-burgundy hover:underline">
+                        +254 720 902 104
+                      </a>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt class="text-[11px] uppercase tracking-[0.18em] text-navy-slate mb-1">Official Email</dt>
+                    <dd>
+                      <a href="mailto:alokadan2015@gmail.com" class="font-semibold text-burgundy hover:underline break-all">
+                        alokadan2015@gmail.com
+                      </a>
+                    </dd>
+                  </div>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Regional Reference Map (Suna West, Migori County — no fabricated pinpoint coordinates) -->
+            <div class="border border-navy/15 bg-white">
+              <div class="px-5 py-3 bg-ivory-warm border-b border-navy/10 flex items-center justify-between text-xs">
+                <span class="font-medium text-navy">Suna West Sub-County, Migori County</span>
+                <span class="text-navy-slate">Regional Area Reference</span>
+              </div>
+              <div class="w-full h-56 bg-ivory-warm relative">
+                <iframe 
+                  title="Map of Suna West Sub-County, Migori County, Kenya"
+                  class="w-full h-full border-0"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=34.25%2C-1.18%2C34.55%2C-0.98&amp;layer=mapnik"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Correspondence Form (6 Columns) -->
+          <div class="lg:col-span-6 bg-white border border-navy/15 p-8 sm:p-10">
+            <h3 class="font-editorial text-2xl font-semibold text-navy mb-2">
+              Send an Official Inquiry
+            </h3>
+            <p class="text-xs text-navy-slate mb-7">
+              Complete the form below to prepare a direct message addressed to the Principal’s office (<span class="text-navy font-medium">alokadan2015@gmail.com</span>).
+            </p>
+
+            <form id="inquiry-form" class="space-y-5">
+              <div>
+                <label for="sender-name" class="block text-xs uppercase tracking-[0.14em] text-navy font-medium mb-2">
+                  Full Name *
+                </label>
+                <input 
+                  type="text" 
+                  id="sender-name" 
+                  required 
+                  placeholder="Parent, Guardian, or Visitor Name"
+                  class="w-full px-4 py-3 bg-ivory border border-navy/20 text-sm text-navy focus:outline-none focus:border-burgundy"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="sender-phone" class="block text-xs uppercase tracking-[0.14em] text-navy font-medium mb-2">
+                    Phone Number *
+                  </label>
+                  <input 
+                    type="tel" 
+                    id="sender-phone" 
+                    required 
+                    placeholder="+254 7XX XXX XXX"
+                    class="w-full px-4 py-3 bg-ivory border border-navy/20 text-sm text-navy focus:outline-none focus:border-burgundy"
+                  />
+                </div>
+                <div>
+                  <label for="inquiry-subject" class="block text-xs uppercase tracking-[0.14em] text-navy font-medium mb-2">
+                    Subject Area
+                  </label>
+                  <select 
+                    id="inquiry-subject"
+                    class="w-full px-4 py-3 bg-ivory border border-navy/20 text-sm text-navy focus:outline-none focus:border-burgundy"
+                  >
+                    <option value="Admissions & Placement Inquiry">Admissions &amp; Placement</option>
+                    <option value="Academic Programme Inquiry">Academic Programmes</option>
+                    <option value="Parent / Guardian Consultation">Parent / Guardian Matter</option>
+                    <option value="General Institutional Correspondence">General Correspondence</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-message" class="block text-xs uppercase tracking-[0.14em] text-navy font-medium mb-2">
+                  Message *
+                </label>
+                <textarea 
+                  id="inquiry-message" 
+                  rows="4" 
+                  required 
+                  placeholder="Write your message to Masara Mixed Senior School..."
+                  class="w-full px-4 py-3 bg-ivory border border-navy/20 text-sm text-navy focus:outline-none focus:border-burgundy"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit" 
+                class="w-full sm:w-auto px-8 py-4 bg-burgundy text-ivory text-xs uppercase tracking-[0.2em] font-medium hover:bg-burgundy-dark transition-colors"
+              >
+                Compose Email to School Office
+              </button>
+
+              <!-- Inline Feedback Banner (Replaces alert()) -->
+              <div id="form-feedback" class="hidden p-4 bg-ivory-warm border-l-2 border-burgundy text-xs text-navy leading-relaxed"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. INSTITUTIONAL FOOTER WITH CENTERBOLT TECHNOLOGIES ATTRIBUTION -->
+  <footer class="bg-navy text-ivory/85 border-t border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 lg:py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 pb-14 border-b border-ivory/15">
+        
+        <!-- School Crest & Institutional Summary (5 Columns) -->
+        <div class="lg:col-span-5">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-14 h-14 bg-white p-1.5 shrink-0">
+              <img 
+                src="Masara logo.jpeg" 
+                alt="Masara Mixed Senior School Crest" 
+                class="w-full h-full object-contain"
+                onerror="this.onerror=null; this.src='https://placehold.co/120x120/FAF7F2/101D35?text=MMSS';"
+              />
+            </div>
+            <div>
+              <span class="font-editorial text-xl font-semibold text-ivory block">Masara Mixed Senior School</span>
+              <span class="text-xs uppercase tracking-[0.18em] text-gold-light">Strive for Excellence</span>
+            </div>
+          </div>
+          <p class="text-sm text-ivory/75 leading-[1.8] max-w-md mb-5">
+            A public mixed-gender boarding senior school located in Suna West Sub-County, Migori County, Kenya — dedicated to discipline, practical learning, and holistic learner development.
+          </p>
+          <p class="text-xs text-ivory/60">
+            KNEC Code: 44744110 &nbsp;|&nbsp; UIC: Y4K6 &nbsp;|&nbsp; Serial No: 6065 &nbsp;|&nbsp; Cluster: C3
+          </p>
+        </div>
+
+        <!-- Navigation Links (3 Columns) -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-gold-light font-semibold mb-5">
+            Institutional Links
+          </h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#home" class="hover:text-gold-light transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-gold-light transition-colors">About the School</a></li>
+            <li><a href="#practical-learning" class="hover:text-gold-light transition-colors">Science &amp; Practicals</a></li>
+            <li><a href="#academics" class="hover:text-gold-light transition-colors">Academic Departments</a></li>
+            <li><a href="#student-life" class="hover:text-gold-light transition-colors">Student Life &amp; Boarding</a></li>
+            <li><a href="#leadership-admissions" class="hover:text-gold-light transition-colors">Leadership &amp; Admissions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Location Summary (4 Columns) -->
+        <div class="lg:col-span-4">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-gold-light font-semibold mb-5">
+            School Administration
+          </h4>
+          <ul class="space-y-3 text-sm text-ivory/80">
+            <li><strong class="text-ivory font-medium">Principal:</strong> Aloka Omondi Daniel</li>
+            <li><strong class="text-ivory font-medium">Location:</strong> Suna West Sub-County, Migori County, Kenya</li>
+            <li>
+              <strong class="text-ivory font-medium">Telephone:</strong> 
+              <a href="tel:+254720902104" class="hover:text-gold-light transition-colors">+254 720 902 104</a>
+            </li>
+            <li>
+              <strong class="text-ivory font-medium">Email:</strong> 
+              <a href="mailto:alokadan2015@gmail.com" class="hover:text-gold-light transition-colors">alokadan2015@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright & Agency Attribution -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/65">
+        <p>
+          &copy; <span id="current-year"></span> Masara Mixed Senior School. All Rights Reserved.
+        </p>
+        <p class="tracking-wide">
+          Designed by 
+          <a 
+            href="https://www.centerbolt.co.ke/" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="text-gold-light hover:text-ivory underline underline-offset-4 transition-colors font-medium"
+          >
+            Centerbolt Technologies
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE BEHAVIOR & ACCESSIBILITY SCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Set Current Year dynamically
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Mobile Navigation Drawer Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      const iconMenu = document.getElementById('icon-menu');
+      const iconClose = document.getElementById('icon-close');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isOpen = !mobileDrawer.classList.contains('hidden');
+        const nextState = forceClose ? false : !isOpen;
+        
+        mobileDrawer.classList.toggle('hidden', !nextState);
+        iconMenu.classList.toggle('hidden', nextState);
+        iconClose.classList.toggle('hidden', !nextState);
+        mobileMenuBtn.setAttribute('aria-expanded', String(nextState));
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+
+      mobileNavLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 3. Academic Directory Editorial Accordion
+      const ledgerItems = document.querySelectorAll('.ledger-item');
+      ledgerItems.forEach(item => {
+        const toggleBtn = item.querySelector('.ledger-toggle');
+        toggleBtn.addEventListener('click', () => {
+          const isAlreadyActive = item.classList.contains('active');
+          
+          ledgerItems.forEach(other => {
+            other.classList.remove('active');
+            const ind = other.querySelector('.ledger-indicator');
+            if (ind) {
+              ind.textContent = 'Details';
+              ind.classList.remove('text-burgundy');
+              ind.classList.add('text-navy-slate');
+            }
+          });
+
+          if (!isAlreadyActive) {
+            item.classList.add('active');
+            const ind = item.querySelector('.ledger-indicator');
+            if (ind) {
+              ind.textContent = 'Expanded';
+              ind.classList.remove('text-navy-slate');
+              ind.classList.add('text-burgundy');
+            }
+          }
+        });
+      });
+
+      // 4. Subtle Scroll Reveal Observer
+      const revealSections = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealSections.forEach(sec => observer.observe(sec));
+      } else {
+        revealSections.forEach(sec => sec.classList.add('is-visible'));
+      }
+
+      // 5. Contact Form Handler (Composes mailto & displays inline confirmation)
+      const inquiryForm = document.getElementById('inquiry-form');
+      const formFeedback = document.getElementById('form-feedback');
+
+      if (inquiryForm) {
+        inquiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('sender-name').value.trim();
+          const phone = document.getElementById('sender-phone').value.trim();
+          const subject = document.getElementById('inquiry-subject').value;
+          const message = document.getElementById('inquiry-message').value.trim();
+
+          const emailBody = `Dear Principal Aloka Omondi Daniel,\n\nName: ${name}\nTelephone: ${phone}\nSubject: ${subject}\n\n${message}\n\nSent via Masara Mixed Senior School Website`;
+          const mailtoUrl = `mailto:alokadan2015@gmail.com?subject=${encodeURIComponent('[Masara Mixed Senior School] ' + subject)}&body=${encodeURIComponent(emailBody)}`;
+
+          formFeedback.classList.remove('hidden');
+          formFeedback.innerHTML = `
+            <strong>Inquiry Prepared for ${name}:</strong> Opening your default email client addressed to 
+            <a href="${mailtoUrl}" class="underline text-burgundy font-medium">alokadan2015@gmail.com</a>. 
+            You may also call the school office directly at <a href="tel:+254720902104" class="underline text-burgundy font-medium">+254 720 902 104</a>.
+          `;
+
+          window.location.href = mailtoUrl;
+        });
+      }
+    });
+  </script>
+</body>
+</html>
